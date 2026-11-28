@@ -625,3 +625,12 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}
 .brandPortrait img{object-position:center 20%}
 .footer .footerMascot{display:block;width:46px;height:46px;flex:0 0 46px;object-fit:cover;object-position:center 20%;border-radius:50%;border:1px solid rgba(255,255,255,.55);box-shadow:0 4px 12px rgba(50,10,18,.2)}
 @media(max-width:800px){.header .brand{width:48px;height:48px;flex-basis:48px}}
+
+/* Welcome song player dock */
+.welcomeMusic{position:fixed;z-index:50;right:18px;bottom:18px;width:min(350px,calc(100vw - 28px));padding:10px;border:1px solid rgba(255,255,255,.55);border-radius:16px;background:linear-gradient(145deg,rgba(255,247,239,.96),rgba(245,211,193,.94));box-shadow:0 16px 42px rgba(44,9,18,.32);backdrop-filter:blur(18px)}
+.welcomeMusicLabel{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 4px 9px;color:#59171b;font:700 10px 'DM Mono',monospace;letter-spacing:1px}
+.welcomeMusicLabel a{color:#a91631;text-decoration:none;font-size:8px}
+.welcomeMusic iframe{display:block;width:100%;height:175px;border:0;border-radius:10px;background:transparent}
+@media(max-width:480px){.welcomeMusic{right:10px;bottom:10px;width:min(330px,calc(100vw - 20px))}}
+/* Strong, bold typography throughout the portfolio */
+body,body *{font-weight:700!important}
