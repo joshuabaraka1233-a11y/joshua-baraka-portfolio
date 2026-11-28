@@ -617,3 +617,11 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}
 .projectArt small{color:#762e3b!important}
 .projectInfo>small{color:#a81638!important}
 .projectArrow{color:#c02b4b!important}
+
+/* Crowned Joshua mascot in all personal logo placements */
+.header .brand{width:58px;height:58px;flex:0 0 58px;padding:3px;overflow:hidden;border-radius:50%;background:#171116;border:1px solid rgba(255,255,255,.35);box-shadow:0 5px 15px rgba(0,0,0,.32),inset 0 1px 2px rgba(255,255,255,.18)}
+.header .navMascot{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 20%}
+.brandPortrait{background:#c7e7f5}
+.brandPortrait img{object-position:center 20%}
+.footer .footerMascot{display:block;width:46px;height:46px;flex:0 0 46px;object-fit:cover;object-position:center 20%;border-radius:50%;border:1px solid rgba(255,255,255,.55);box-shadow:0 4px 12px rgba(50,10,18,.2)}
+@media(max-width:800px){.header .brand{width:48px;height:48px;flex-basis:48px}}
