@@ -56,3 +56,38 @@
 .contactPhone:hover{color:#ff6976}
 .contactPhone svg{color:#ff4050}
 @media(prefers-reduced-motion:reduce){.primary,.plain,.nav .navbtn,.primary:before,.primary svg,.plain svg,.nav .navbtn svg{transition:none}}
+
+/* Warm mocha + beige-brown foundation with Joshua's red signature accent */
+:root{--bg:#211813;--panel:#30231c;--line:#594337;--text:#f6eee5;--muted:#c2ad9b;--blue:#e33a3f;--cyan:#f06a52;--accent-red:#e52f3d;--accent-red-bright:#ff5962;--accent-red-deep:#a81725}
+html,body{background:#211813!important;color:#f6eee5}
+body{background:linear-gradient(145deg,#211813 0%,#2b1e18 48%,#1b1411 100%)!important}
+.header{border-bottom-color:#74574455}.brand b span,.footer>b span{color:#f04a50}.brand small,.footer small{color:#d0bba8}
+.nav a{color:#c8b6a5}.nav a.active:after{background:#ed3d47}.nav .navbtn{background:#38251f;border-color:#080605!important}
+.eyebrow,.kicker{color:#d9bda7}.eyebrow i{background:#ee414b;box-shadow:0 0 12px #ee414b}
+.hero h1 em,.heading h2 em,.contact h2 em{background:linear-gradient(105deg,#fff0df,#ff7772 58%,#e52f3d);background-clip:text;color:transparent}
+.heroText>p{color:#d0bdad}.heroText>p b{color:#fff4e8}.meta,.scroll{color:#b49d88}.scroll svg{color:#ef555a}
+.g1{background:#a82d32;opacity:.14}.g2{background:#a65c38;opacity:.12}
+.editor{background:linear-gradient(145deg,#3a2a22,#211813);border-color:#b85a5055;box-shadow:0 28px 90px #08040399,0 0 70px #b3313820}
+.editorbar{background:#3b2a22;color:#e0c9b3;border-bottom-color:#f4dfcf20}.editorbar small{color:#ff7772}
+.code{background:#2b1f19}.code aside{color:#947763}.code pre{color:#f0dfd0}.code pre i{color:#ff8b82}.code pre b,.code pre strong{color:#ff6268}.code pre u{color:#e7b38a}
+.editorfoot{border-top-color:#f4dfcf20;color:#bba28c}.editorfoot span:first-child{color:#ff7772}
+.float{background:#3b2a22ee;border-color:#a75a4f66;box-shadow:0 15px 50px #08040388}.f1 small{color:#ff8c83}.f1 span,.f2 small{color:#d0b7a2}.f2>svg{background:#5a2828;color:#ff7772}
+.orb{border-color:#e24a4a45}.o2{border-color:#d65a4b3d}
+.ticker{background:#2a1e18;border-color:#684d3c;color:#c7ad96}
+.section{color:#f6eee5}.kicker{color:#f06b61}.heading p{color:#d0bcaa}.heading h2 em{color:#c7ad98;background:none}
+.cards article{background:linear-gradient(145deg,#3a2a22,#2a1e18);border-color:#624938}.cards article:hover{border-color:#d64a4e}.cards svg{color:#ff7772}.cards p,.projectInfo p{color:#d0bcaa}
+.projects{border-color:#604736}.project{border-color:#604736}.projectArt{border-color:#8a6550}
+.projectArt.violet{background:radial-gradient(ellipse,#78343a,#321f1b 72%)}.projectArt.blue{background:radial-gradient(ellipse,#8f3738,#33201b 72%)}.projectArt.cyan{background:radial-gradient(ellipse,#814332,#302019 72%)}
+.projectInfo>small{color:#ff8b80}.projectArrow{color:#ff7772}.projectInfo label{border-color:#8a655044;color:#e7d4c3}.caseLink{color:#ff8982}.caseLink:hover{color:#fff0e5}
+.note{color:#c2aa94}.note b{color:#f1dfcf}.skills{background:linear-gradient(180deg,transparent,#38251d88 45%,transparent)}
+.skillbox{background:#30221b;border-color:#654a38}.skillbox>div:first-child{color:#e4d0bd;border-color:#624735}.skillbox svg{color:#ff7772}.skillbox small{color:#d28b75}
+.chips span{background:#3b2a21;border-color:#70503b;color:#f0dfcf}.chips i{color:#ff7772}
+.contact>p{color:#d2bead}.contactfoot{border-color:#624735;color:#d0bba8}.contactfoot svg{color:#ff7772}
+.footer{border-color:#624735;color:#c0a891}.footer a:hover{color:#ff7772}
+.aboutStats{border-color:#624735}.aboutStats b{color:#ff7772}.aboutStats span{color:#c9b09a}
+.filters button{background:#38271f;border-color:#72513c;color:#dfc9b4}.filters button.selected,.filters button:hover{border-color:#ed454d;background:#58282a;color:#fff2e8}
+.contactForm{background:linear-gradient(145deg,#3b2a22,#281c17);border-color:#74513e}.contactForm label{color:#e0c9b5}
+.contactForm input,.contactForm textarea{background:#211713;border-color:#70503c;color:#fff0e4}.contactForm input:focus,.contactForm textarea:focus{border-color:#ef454d}.contactForm>small{color:#c3a88f}
+.contactPhone{color:#f0ddcc}.contactPhone svg{color:#ff5962}.float,.editor,.cards article,.skillbox,.contactForm{backdrop-filter:blur(10px)}
+@media(max-width:800px){.nav{background:#2b1e18;border-bottom:1px solid #76543e}}
+.primary{background:linear-gradient(115deg,#a81725 0%,#e52f3d 52%,#ff5962 100%)!important}.plain{background:#38251f;color:#fff0e5!important}.plain:hover{background:#542329;color:#ff8b8f!important}.nav .navbtn:hover{background:#a81725}
