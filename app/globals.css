@@ -634,3 +634,12 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}
 @media(max-width:480px){.welcomeMusic{right:10px;bottom:10px;width:min(330px,calc(100vw - 20px))}}
 /* Strong, bold typography throughout the portfolio */
 body,body *{font-weight:700!important}
+
+/* Clear live-site actions on featured portfolio projects */
+.projectLinks{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:14px}
+.liveProjectTitle{color:inherit;text-decoration:none;transition:color .2s ease}
+.liveProjectTitle:hover{color:#d73555}
+.projectLinks .caseLink{margin-top:0;min-height:36px;padding:8px 11px;border:1px solid rgba(255,255,255,.24);border-radius:999px}
+.projectLinks .caseLink:first-child{background:rgba(192,22,57,.12);border-color:rgba(220,52,82,.45)}
+.projectLinks .caseLink:hover{background:rgba(192,22,57,.22);border-color:#dc3452}
+@media(max-width:480px){.projectLinks{gap:8px}.projectLinks .caseLink{font-size:8px;padding:8px 9px}}
