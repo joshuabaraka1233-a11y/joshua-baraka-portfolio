@@ -247,3 +247,69 @@ body{
  .projectInfo{padding:17px 5px 10px}
  .projectArrow{top:215px}
 }
+
+/* Floating pill navigation inspired by the supplied reference */
+.header{
+ width:max-content;max-width:calc(100% - 32px);height:78px;min-height:78px;
+ margin:18px auto 0;padding:7px 12px;
+ display:flex;align-items:center;justify-content:center;gap:13px;
+ position:sticky;top:14px;z-index:50;
+ border:1px solid #ffffff25;border-radius:999px;
+ background:linear-gradient(180deg,#19191f 0%,#08090e 78%,#050609 100%);
+ box-shadow:0 13px 32px #0009,inset 0 1px 0 #ffffff20,inset 0 -3px 0 #c5033730;
+ backdrop-filter:blur(22px) saturate(150%);
+}
+.brand{
+ flex:0 0 auto;width:54px;height:54px;justify-content:center;
+ border-radius:50%;gap:0;background:radial-gradient(circle at 35% 25%,#33333a,#101116 70%);
+ border:1px solid #ffffff13;box-shadow:0 4px 12px #0008,inset 0 1px 0 #ffffff1a;
+}
+.brand b{font-size:17px;letter-spacing:-1.5px;color:#fff0e7}
+.brand small{display:none}
+.brand b span{color:#f04455}
+.nav{height:100%;display:flex;align-items:center;justify-content:center;gap:5px}
+.nav a{
+ min-width:66px;height:62px;padding:7px 13px 6px;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+ position:relative;border:1px solid transparent;border-radius:27px 27px 19px 19px;
+ color:#a9a9b2;font-size:9px;font-weight:600;letter-spacing:.1px;
+ transition:color .22s ease,background .22s ease,border-color .22s ease,transform .22s ease,box-shadow .22s ease;
+}
+.nav a:hover{color:#fff0e7;background:#ffffff0c;transform:translateY(-1px)}
+.nav a.active{
+ color:#ff596b;border-color:#c50337;
+ background:linear-gradient(180deg,#c5033722,#c5033708);
+ box-shadow:0 0 18px #c5033730,inset 0 1px 0 #ff9ba333;
+}
+.nav a.active:after{
+ content:"";position:absolute;bottom:4px;left:50%;transform:translateX(-50%);
+ width:4px;height:4px;border-radius:50%;background:#ff5367;
+ box-shadow:0 0 9px #ff5367;
+}
+.navIcon{height:21px;display:flex;align-items:center;justify-content:center}
+.navLabel{font:8px Manrope,Arial,sans-serif;letter-spacing:.1px}
+.navContact{
+ width:43px;height:43px;flex:0 0 43px;display:grid;place-items:center;
+ color:#fed7b8;border:1px solid #c5033766;border-radius:50%;
+ background:linear-gradient(145deg,#59171b,#180b12);
+ box-shadow:0 3px 12px #0008,0 0 15px #c5033720;
+ transition:transform .2s ease,box-shadow .2s ease;
+}
+.navContact:hover{transform:translateY(-2px);box-shadow:0 0 22px #c5033766}
+.mobile{display:none}
+@media(max-width:800px){
+ .header{width:calc(100% - 24px);max-width:520px;height:72px;min-height:72px;top:9px;margin-top:12px;padding:6px 8px;gap:7px}
+ .brand{width:46px;height:46px}
+ .nav{flex:1;min-width:0;gap:1px}
+ .nav a{flex:1;min-width:0;height:58px;padding:5px 4px}
+ .navLabel{font-size:7px}
+ .navIcon svg{width:17px;height:17px}
+ .navContact{width:37px;height:37px;flex-basis:37px}
+}
+@media(max-width:390px){
+ .header{width:calc(100% - 14px);padding:5px;gap:4px}
+ .brand{width:40px;height:40px}
+ .nav a{padding:4px 2px}
+ .navLabel{font-size:6.5px}
+ .navContact{width:32px;height:32px;flex-basis:32px}
+}
