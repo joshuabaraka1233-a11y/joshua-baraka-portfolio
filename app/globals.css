@@ -523,3 +523,12 @@ button,.navbtn,.navContact,.primary,.plain,.filters button,.contactForm button{
  box-shadow:0 10px 18px rgba(45,8,15,.32),inset 0 1px 2px rgba(255,255,255,.45)!important;
 }
 .navbtn:hover{transform:translateY(-2px);box-shadow:0 14px 22px rgba(45,8,15,.4),0 0 18px rgba(197,3,55,.28)!important}
+
+/* Viewport/layout repair: remove right-side dead strip and horizontal clipping */
+html{width:100%!important;min-width:320px;overflow-x:clip!important}
+body{width:100%!important;min-width:320px;min-height:100vh;margin:0!important;overflow-x:clip!important;background-color:#59171b!important}
+main{display:block;width:100%!important;max-width:none!important;min-width:0!important;min-height:100vh;margin:0!important;overflow-x:clip;position:relative}
+main>.wrap,.wrap{width:100%;max-width:1180px;margin-left:auto!important;margin-right:auto!important}
+.header{width:calc(100% - 40px);max-width:1240px}
+.hero,.ticker,.section,.contact,.footer{max-width:none}
+@media(max-width:800px){.header{width:calc(100% - 24px)}}
