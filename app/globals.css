@@ -591,3 +591,29 @@ html{scroll-behavior:smooth;scroll-padding-top:110px}
 @media(max-width:800px){
  .brandPortrait{width:clamp(132px,38vw,190px);margin:0 auto 18px}
 }
+
+/* Distinct project brand marks in the featured-work cards */
+.projectArt.violet{background:radial-gradient(circle at 50% 42%,#f6c7b3 0%,#d99a8b 48%,#8e4247 100%)}
+.projectArt.blue{background:radial-gradient(circle at 50% 42%,#f8d7bd 0%,#d79b8c 48%,#71303a 100%)}
+.projectBrandMark{
+ position:relative;z-index:1;width:174px;height:174px;border-radius:50%;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+ color:#a90e32;background:rgba(255,244,232,.22);
+ border:1px solid rgba(255,239,222,.66);
+ box-shadow:0 0 0 17px rgba(255,239,222,.10),0 0 0 34px rgba(169,14,50,.08),inset 0 1px 14px rgba(255,255,255,.3);
+}
+.projectBrandMark.love{color:#a80e32}
+.projectBrandMark.hope{color:#7c2635}
+.projectBrandMark b{
+ font:700 11px 'DM Mono',monospace!important;letter-spacing:1.15px!important;
+ color:#5b2029!important;text-align:center;line-height:1.25;
+}
+.projectBrandMark span{
+ position:static!important;inset:auto!important;display:block;
+ font:7px 'DM Mono',monospace!important;letter-spacing:1.3px!important;
+ color:#6f3539!important;text-align:center;
+}
+.projectArt>span{color:#702a35!important}
+.projectArt small{color:#762e3b!important}
+.projectInfo>small{color:#a81638!important}
+.projectArrow{color:#c02b4b!important}
