@@ -479,3 +479,31 @@ body{
 .navContact{color:#fed7b8!important}
 .g1,.g2{opacity:.09}
 @media(max-width:800px){.nav{background:rgba(40,10,15,.96)!important}}
+
+/* LIQUID GLASS BUTTON SYSTEM — glossy, dimensional, burgundy/red brand finish */
+.primary,.plain,.contactForm button,.filters button,.navContact{
+ position:relative;isolation:isolate;overflow:hidden;border:1px solid rgba(255,255,255,.58)!important;border-radius:999px!important;text-decoration:none;transform:translateZ(0);transition:transform .24s ease,box-shadow .24s ease,filter .24s ease,background .24s ease;
+}
+.primary,.contactForm button{
+ color:#fff!important;
+ background:radial-gradient(ellipse at 18% 0%,rgba(255,255,255,.62),transparent 34%),linear-gradient(115deg,#59171b 0%,#a91631 42%,#e32650 72%,#ff7180 100%)!important;
+ box-shadow:0 12px 18px rgba(65,7,20,.38),0 4px 0 rgba(58,8,17,.9),0 0 18px rgba(197,3,55,.30),inset 0 2px 2px rgba(255,255,255,.58),inset 0 -7px 12px rgba(60,4,17,.35)!important;
+ text-shadow:0 1px 2px rgba(50,0,10,.55);padding:15px 24px!important;font-weight:800;
+}
+.primary:before,.plain:before,.contactForm button:before,.filters button:before,.navContact:before{
+ content:"";position:absolute;z-index:-1;inset:1px 2px 52% 2px;border-radius:inherit;background:linear-gradient(180deg,rgba(255,255,255,.40),rgba(255,255,255,.02));pointer-events:none;
+}
+.primary:after,.plain:after,.contactForm button:after{content:"";position:absolute;z-index:-1;inset:-40% auto -40% -45%;width:34%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.36),transparent);transition:left .55s ease}
+.primary:hover:after,.plain:hover:after,.contactForm button:hover:after{left:125%}
+.primary:hover,.contactForm button:hover{transform:translateY(-3px);filter:saturate(1.18) brightness(1.08);box-shadow:0 17px 24px rgba(65,7,20,.43),0 5px 0 rgba(58,8,17,.9),0 0 28px rgba(227,38,80,.45),inset 0 2px 2px rgba(255,255,255,.68),inset 0 -7px 12px rgba(60,4,17,.3)!important}
+.primary:active,.contactForm button:active,.plain:active{transform:translateY(2px);box-shadow:0 3px 7px rgba(65,7,20,.4),inset 0 3px 8px rgba(40,0,10,.4)!important}
+.plain{color:#fff2e9!important;background:radial-gradient(ellipse at 20% 0%,rgba(255,255,255,.36),transparent 40%),linear-gradient(115deg,rgba(28,8,17,.97),rgba(89,23,36,.95) 58%,rgba(28,8,17,.97))!important;box-shadow:0 11px 18px rgba(45,8,15,.32),0 4px 0 rgba(24,5,9,.95),inset 0 2px 2px rgba(255,255,255,.36),inset 0 -7px 12px rgba(0,0,0,.45)!important;padding:13px 21px!important}
+.plain:hover{color:#fff!important;transform:translateY(-3px);box-shadow:0 16px 24px rgba(45,8,15,.42),0 5px 0 rgba(24,5,9,.95),0 0 22px rgba(197,3,55,.28),inset 0 2px 2px rgba(255,255,255,.45)!important}
+.contactForm button{align-self:flex-start;cursor:pointer}
+.filters button{color:#542026!important;background:linear-gradient(145deg,rgba(255,255,255,.58),rgba(255,247,239,.18))!important;box-shadow:0 7px 12px rgba(70,20,20,.16),inset 0 1px 2px rgba(255,255,255,.8),inset 0 -3px 6px rgba(89,23,27,.12)!important;padding:10px 18px!important}
+.filters button.selected,.filters button:hover{color:white!important;background:linear-gradient(130deg,#59171b,#a91631 60%,#e32650)!important;border-color:rgba(255,255,255,.65)!important;box-shadow:0 9px 16px rgba(70,10,25,.3),0 0 18px rgba(197,3,55,.3),inset 0 1px 2px rgba(255,255,255,.5)!important;transform:translateY(-2px)}
+.navContact{background:linear-gradient(145deg,#a91631,#59171b 68%,#260b12)!important;box-shadow:0 7px 14px rgba(40,5,12,.38),inset 0 1px 2px rgba(255,255,255,.55),inset 0 -4px 8px rgba(0,0,0,.35)!important}
+.navContact:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 10px 18px rgba(40,5,12,.42),0 0 18px rgba(197,3,55,.32)!important}
+.primary svg,.plain svg,.contactForm button svg{transition:transform .24s ease}
+.primary:hover svg,.plain:hover svg,.contactForm button:hover svg{transform:translate(3px,-2px)}
+@media(prefers-reduced-motion:reduce){.primary,.plain,.contactForm button,.filters button,.navContact,.primary:after,.plain:after{transition:none}}
