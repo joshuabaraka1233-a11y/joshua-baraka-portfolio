@@ -532,3 +532,38 @@ main>.wrap,.wrap{width:100%;max-width:1180px;margin-left:auto!important;margin-r
 .header{width:calc(100% - 40px);max-width:1240px}
 .hero,.ticker,.section,.contact,.footer{max-width:none}
 @media(max-width:800px){.header{width:calc(100% - 24px)}}
+
+/* Ambient motion and scroll choreography inspired by the supplied screen recording */
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+.portfolioScene{position:relative;isolation:isolate;overflow:clip}
+.ambientDecor{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.ambientDecor .spark,.ambientDecor .ghost{position:absolute;display:block;user-select:none;will-change:transform}
+.ambientDecor .spark{font-size:18px;color:#ffd18b;text-shadow:0 0 13px #ffbd6855;animation:floatSpark 8s ease-in-out infinite}
+.ambientDecor .ghost{font-size:19px;color:#86c8d0;opacity:.62;text-shadow:0 0 12px #83d6e344;animation:floatGhost 11s ease-in-out infinite}
+.s1{top:8%;left:8%;animation-delay:-2s!important}.s2{top:26%;right:9%;animation-delay:-5s!important}
+.s3{top:49%;left:15%;animation-delay:-1s!important}.s4{top:70%;right:17%;animation-delay:-6s!important}
+.s5{top:91%;left:72%;animation-delay:-3s!important}
+.gho1{top:16%;right:17%;animation-delay:-3s!important}.gho2{top:38%;left:5%;animation-delay:-7s!important}
+.gho3{top:59%;right:7%;animation-delay:-1s!important}.gho4{top:79%;left:31%;animation-delay:-5s!important}
+.gho5{top:94%;right:32%;animation-delay:-8s!important}
+@keyframes floatSpark{0%,100%{transform:translate3d(0,0,0) rotate(0deg);opacity:.42}50%{transform:translate3d(13px,-22px,0) rotate(35deg);opacity:.95}}
+@keyframes floatGhost{0%,100%{transform:translate3d(0,0,0) rotate(-8deg);opacity:.38}50%{transform:translate3d(-12px,-25px,0) rotate(9deg);opacity:.8}}
+/* Elements gently enter as the visitor scrolls through the page */
+#home .heroText,#home .visual,.section .kicker,.section .heading,.cards article,.project,.skillbox,.contact>*{
+ opacity:0;transform:translateY(26px);
+ transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1);
+}
+#home .heroText.in-view,#home .visual.in-view,.section .kicker.in-view,.section .heading.in-view,
+.cards article.in-view,.project.in-view,.skillbox.in-view,.contact>*.in-view{
+ opacity:1;transform:translateY(0);
+}
+.cards article:nth-child(2),.project:nth-child(2){transition-delay:.12s}
+.cards article:nth-child(3){transition-delay:.22s}
+.projectArt{transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .6s ease}
+.project:hover .projectArt{transform:scale(1.025);filter:saturate(1.18)}
+.cards article{transition-delay:.08s}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .ambientDecor .spark,.ambientDecor .ghost{animation:none}
+ #home .heroText,#home .visual,.section .kicker,.section .heading,.cards article,.project,.skillbox,.contact>*{opacity:1;transform:none;transition:none}
+}
