@@ -667,3 +667,11 @@ body,body *{font-weight:700!important}
  .header .navIcon svg{width:15px!important;height:15px!important}
  .header .navContact{width:31px!important;height:31px!important;flex-basis:31px!important}
 }
+
+/* Native Welcome soundtrack control */
+.siteMusic{position:fixed;right:18px;bottom:18px;z-index:900;display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid rgba(255,235,220,.5);border-radius:999px;background:rgba(30,12,16,.88);color:#fff0e7;box-shadow:0 12px 34px rgba(0,0,0,.28);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);font:9px 'DM Mono',monospace}
+.siteMusic button{display:flex;align-items:center;gap:8px;border:0;background:transparent;color:inherit;cursor:pointer;font:inherit}
+.siteMusic button:hover{color:#ff8290}
+.siteMusic .musicState{font-size:8px;letter-spacing:.08em;color:#e8bdb1}
+@media(max-width:800px){.siteMusic{right:12px;bottom:88px;padding:9px 12px;gap:9px}}
+@media(max-width:380px){.siteMusic{right:8px;bottom:86px;font-size:8px}.siteMusic .musicState{display:none}}
