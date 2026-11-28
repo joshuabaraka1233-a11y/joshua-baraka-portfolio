@@ -355,3 +355,17 @@ body{background:radial-gradient(ellipse at 12% 8%,#8a393d 0%,transparent 42%),ra
 .filters button{background:#ffffff12;border-color:#ffffff50;color:#fff0e7}
 .filters button.selected,.filters button:hover{background:#e3263e;border-color:#ff9ca4;color:white}
 @media(max-width:800px){.nav{background:#211014;border-bottom:1px solid #ffffff35}}
+
+/* Contact section layout fix: keep the phone footer below the enquiry form */
+.contact{min-height:0!important;padding-bottom:42px!important;display:flex;flex-direction:column;align-items:flex-start}
+.contactForm{width:min(100%,670px);display:flex;flex-direction:column;align-items:stretch;gap:16px;padding:26px!important;margin:30px 0 0!important;position:relative;z-index:1;overflow:visible}
+.contactForm h3{margin:0 0 2px!important}
+.contactForm .formRow{display:flex;gap:14px;width:100%;margin:0}
+.contactForm label{min-width:0;line-height:1.5}
+.contactForm input,.contactForm textarea{display:block;margin-top:2px;line-height:1.5}
+.contactForm>label{margin:0!important}
+.contactForm button{align-self:flex-start;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:14px 20px;margin:0;white-space:normal;line-height:1.35}
+.contactForm>small{display:block;position:static;margin:0!important;padding:0!important;border:0!important;color:#f0d6ca!important;font:11px/1.6 Manrope,Arial,sans-serif!important;letter-spacing:0!important;text-decoration:none!important;opacity:.9}
+.contactfoot{position:static!important;inset:auto!important;width:100%;margin-top:38px;padding:20px 0 0!important;border-top:1px solid #ffffff40;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;line-height:1.6}
+.contactfoot span{display:inline-flex;align-items:center;gap:9px}
+@media(max-width:800px){.contact{padding-bottom:32px!important}.contactForm{padding:20px!important;margin-top:24px!important}.contactForm .formRow{flex-direction:column;gap:14px}.contactfoot{flex-direction:column;gap:12px;margin-top:28px}}
