@@ -437,3 +437,45 @@ h1,h2,h3,.projectInfo h3,.cards h3,.contactForm h3{color:#fff0e7}
 .plain:hover{background:#c50337!important;color:#fff!important}
 .navContact{color:#fed7b8!important}
 @media(max-width:800px){.nav{background:#321116!important}}
+
+/* OFFICIAL SITE BACKGROUND — exact burgundy to peach gradient reference */
+:root{--bg:#59171b;--text:#2b1012;--muted:#5b3030;--accent-red:#c50337;--accent-red-bright:#a91631}
+html{background:#59171b!important}
+body{
+ color:#2b1012!important;
+ background:linear-gradient(180deg,#59171b 0%,#682b2d 24%,#945b54 48%,#c58f7d 70%,#e7b9a2 86%,#fed7b8 100%)!important;
+ background-attachment:fixed!important;
+}
+.hero h1,.heading h2,.contact h2,.cards h3,.projectInfo h3,.contactForm h3{color:#321316!important}
+.hero h1 em,.heading h2 em,.contact h2 em{color:#c50337!important;-webkit-text-fill-color:#c50337!important;background:none!important}
+.kicker,.eyebrow,.projectInfo>small,.projectArt small,.projectArt span,.caseLink,.aboutStats b,.cards svg,.skillbox svg,.contactfoot svg,.contactPhone svg,.chips i{color:#a91631!important}
+.heroText>p,.heading p,.cards p,.projectInfo p,.contact>p{color:#3d2020!important}
+.heroText>p b{color:#240d10!important}
+.meta,.scroll,.note,.note b{color:#542c2b!important}
+.ticker{background:rgba(89,23,27,.13)!important;border-color:rgba(89,23,27,.22)!important;color:#4a2024!important;backdrop-filter:blur(14px)}
+/* transparent glass surfaces reveal the burgundy-peach gradient underneath */
+.cards article,.project,.skillbox,.contactForm{
+ background:rgba(255,247,239,.17)!important;
+ border:1px solid rgba(255,247,239,.52)!important;
+ box-shadow:0 14px 38px rgba(61,17,22,.16),inset 0 1px 0 rgba(255,255,255,.45)!important;
+ backdrop-filter:blur(18px) saturate(120%)!important;
+}
+.cards article:hover,.project:hover{border-color:rgba(197,3,55,.55)!important;box-shadow:0 18px 44px rgba(61,17,22,.22),0 0 20px rgba(197,3,55,.12)!important}
+.projectArt,.projectArt.violet,.projectArt.blue,.projectArt.cyan{background:rgba(255,247,239,.15)!important;border:1px solid rgba(255,247,239,.48)!important}
+.projectArt b{color:#a91631!important;text-shadow:0 8px 28px rgba(61,17,22,.15)}
+.projectInfo label,.chips span,.filters button{background:rgba(89,23,27,.09)!important;border:1px solid rgba(89,23,27,.24)!important;color:#321316!important}
+.filters button.selected,.filters button:hover{background:#c50337!important;border-color:#c50337!important;color:#fff!important}
+.skillbox>div:first-child{color:#8f1730!important;border-color:rgba(89,23,27,.22)!important}
+.contactForm label{color:#54272a!important}
+.contactForm input,.contactForm textarea{background:rgba(255,247,239,.45)!important;border:1px solid rgba(89,23,27,.28)!important;color:#321316!important}
+.contactForm input::placeholder,.contactForm textarea::placeholder{color:#805b54!important}
+.contactForm input:focus,.contactForm textarea:focus{border-color:#c50337!important;box-shadow:0 0 0 3px rgba(197,3,55,.12)}
+.contactForm>small{color:#542c2b!important}
+.contactfoot,.footer,.aboutStats{border-color:rgba(89,23,27,.25)!important}
+.contactfoot,.footer,.aboutStats span{color:#542c2b!important}
+.primary{background:linear-gradient(110deg,#59171b 0%,#a91631 58%,#c50337 100%)!important;color:#fff!important}
+.plain{color:#59171b!important;background:rgba(255,247,239,.22)!important}
+.plain:hover{background:#c50337!important;color:#fff!important}
+.navContact{color:#fed7b8!important}
+.g1,.g2{opacity:.09}
+@media(max-width:800px){.nav{background:rgba(40,10,15,.96)!important}}
