@@ -8,3 +8,51 @@
 .contactForm{max-width:670px;border:1px solid #263b57;background:linear-gradient(145deg,#101a29eF,#0a111c);padding:24px;border-radius:5px;margin:30px 0 70px}.contactForm h3{font-size:16px;margin:0 0 20px}.contactForm label{display:flex;flex-direction:column;gap:8px;font:9px 'DM Mono';color:#9eb1c9;letter-spacing:.4px;flex:1}.formRow{display:flex;gap:14px;margin-bottom:15px}.contactForm input,.contactForm textarea{width:100%;border:1px solid #2a3b53;background:#080f19;color:#edf3ff;padding:12px;font:11px Manrope;outline:none;border-radius:3px;resize:vertical}.contactForm input:focus,.contactForm textarea:focus{border-color:#5a9cff}.contactForm>label{margin-bottom:17px}.contactForm button{border:0;cursor:pointer}.contactForm>small{display:block;color:#74869e;font:8px 'DM Mono';margin-top:13px}.contactfoot{bottom:20px}
 @media(max-width:800px){.project{grid-template-columns:1fr 28px;gap:14px}.projectArt{grid-column:1/-1}.projectInfo{grid-column:1}.projectArrow{grid-column:2;grid-row:2}.aboutStats{grid-template-columns:1fr 1fr}.contactForm{margin-bottom:100px}}
 @media(max-width:480px){.aboutStats{grid-template-columns:1fr;gap:8px}.aboutStats div{gap:15px}.filters{flex-wrap:wrap}.project{grid-template-columns:1fr 25px}.projectArt{height:185px}.formRow{flex-direction:column}.contactForm{padding:17px}.contactActions{align-items:flex-start;flex-direction:column;gap:15px}}
+
+/* Joshua's signature action buttons: electric red, crisp black outline, lively motion */
+:root{--accent-red:#f12b3d;--accent-red-bright:#ff4050;--accent-red-deep:#b90e24}
+.primary,.plain,.nav .navbtn{
+  position:relative;isolation:isolate;
+  border:2px solid #000!important;
+  outline:1px solid #000;
+  box-shadow:0 4px 0 #000,0 0 0 1px #ffffff12;
+  transition:transform .22s ease,background .22s ease,box-shadow .22s ease,color .22s ease;
+  font-weight:800;letter-spacing:.15px;
+}
+.primary{
+  color:#fff!important;
+  background:linear-gradient(115deg,#c91029 0%,#f12b3d 52%,#ff5962 100%)!important;
+  padding:15px 20px;
+  text-shadow:0 1px 1px #710a19;
+  overflow:hidden;
+}
+.primary:before{
+  content:"";position:absolute;z-index:-1;inset:0;
+  background:linear-gradient(110deg,transparent 20%,#ffffff38 48%,transparent 72%);
+  transform:translateX(-130%);transition:transform .55s ease;
+}
+.primary:hover:before{transform:translateX(130%)}
+.primary:hover,.plain:hover,.nav .navbtn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 7px 0 #000,0 0 22px #f12b3d45;
+}
+.primary:active,.plain:active,.nav .navbtn:active{
+  transform:translateY(2px);box-shadow:0 1px 0 #000;
+}
+.primary svg,.plain svg,.nav .navbtn svg{transition:transform .22s ease}
+.primary:hover svg,.plain:hover svg,.nav .navbtn:hover svg{transform:translate(3px,-2px)}
+.plain{
+  color:#fff!important;background:#10131b;
+  padding:13px 17px;border-color:#000!important;
+  box-shadow:0 4px 0 #000,0 0 0 1px #f12b3d70;
+}
+.plain:hover{background:#211017;color:#ff6976!important}
+.nav .navbtn{
+  color:#fff!important;background:#151018;
+  border-color:#000!important;
+  box-shadow:0 3px 0 #000,0 0 0 1px #f12b3d8a;
+}
+.nav .navbtn:hover{background:#b90e24}
+.contactPhone:hover{color:#ff6976}
+.contactPhone svg{color:#ff4050}
+@media(prefers-reduced-motion:reduce){.primary,.plain,.nav .navbtn,.primary:before,.primary svg,.plain svg,.nav .navbtn svg{transition:none}}
