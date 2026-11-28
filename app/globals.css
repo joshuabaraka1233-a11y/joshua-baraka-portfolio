@@ -369,3 +369,71 @@ body{background:radial-gradient(ellipse at 12% 8%,#8a393d 0%,transparent 42%),ra
 .contactfoot{position:static!important;inset:auto!important;width:100%;margin-top:38px;padding:20px 0 0!important;border-top:1px solid #ffffff40;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;line-height:1.6}
 .contactfoot span{display:inline-flex;align-items:center;gap:9px}
 @media(max-width:800px){.contact{padding-bottom:32px!important}.contactForm{padding:20px!important;margin-top:24px!important}.contactForm .formRow{flex-direction:column;gap:14px}.contactfoot{flex-direction:column;gap:12px;margin-top:28px}}
+
+/* Unified colour correction — one consistent burgundy / crimson / peach palette */
+:root{
+ --bg:#59171b;--panel:rgba(255,255,255,.10);--line:rgba(254,215,184,.28);
+ --text:#fff0e7;--muted:#e8c8b9;--blue:#d91f3d;--cyan:#f04b60;
+ --accent-red:#c50337;--accent-red-bright:#f04455;--accent-red-deep:#59171b;
+}
+html{background:#59171b}
+body{
+ color:#fff0e7!important;
+ background:
+  radial-gradient(ellipse at 18% 0%,rgba(164,75,70,.42),transparent 42%),
+  radial-gradient(ellipse at 92% 82%,rgba(39,7,13,.36),transparent 44%),
+  linear-gradient(135deg,#6a292b 0%,#59171b 52%,#451216 100%)!important;
+}
+h1,h2,h3,.projectInfo h3,.cards h3,.contactForm h3{color:#fff0e7}
+.hero h1 em,.heading h2 em,.contact h2 em{
+ color:#f04455!important;-webkit-text-fill-color:#f04455;
+ background:none!important;
+}
+.kicker,.eyebrow,.projectInfo>small,.projectArt small,.projectArt span,
+.caseLink,.aboutStats b,.cards svg,.skillbox svg,.contactfoot svg,
+.contactPhone svg,.chips i{color:#ff7a83!important}
+.heroText>p,.heading p,.cards p,.projectInfo p,.contact>p{color:#f4dfd5!important}
+.meta,.scroll,.note,.note b{color:#e8c8b9!important}
+.ticker{background:rgba(35,7,12,.24)!important;border-color:rgba(255,240,231,.18)!important;color:#f4d5c5!important}
+.cards article,.project,.skillbox,.contactForm{
+ background:rgba(255,240,231,.085)!important;
+ border:1px solid rgba(255,240,231,.30)!important;
+ box-shadow:0 14px 38px rgba(24,4,8,.22),inset 0 1px 0 rgba(255,255,255,.24)!important;
+ backdrop-filter:blur(18px) saturate(125%)!important;
+}
+.cards article:hover,.project:hover{
+ border-color:rgba(255,122,131,.75)!important;
+ box-shadow:0 18px 44px rgba(24,4,8,.30),0 0 20px rgba(197,3,55,.15)!important;
+}
+.projectArt,.projectArt.violet,.projectArt.blue,.projectArt.cyan{
+ background:linear-gradient(145deg,rgba(255,240,231,.13),rgba(255,240,231,.035))!important;
+ border:1px solid rgba(255,240,231,.27)!important;
+}
+.projectArt b{color:#ff9ba0!important}
+.projectInfo label,.chips span,.filters button{
+ background:rgba(28,5,10,.22)!important;
+ border:1px solid rgba(255,240,231,.24)!important;
+ color:#fff0e7!important;
+}
+.filters button.selected,.filters button:hover{
+ background:#c50337!important;border-color:#ff8a93!important;color:#fff!important;
+}
+.skillbox>div:first-child{color:#ff9ba0!important;border-color:rgba(255,240,231,.2)!important}
+.contactForm label{color:#f7d9ce!important}
+.contactForm input,.contactForm textarea{
+ background:rgba(28,5,10,.38)!important;
+ border:1px solid rgba(255,240,231,.28)!important;color:#fff0e7!important;
+}
+.contactForm input::placeholder,.contactForm textarea::placeholder{color:#cdaea5!important}
+.contactForm input:focus,.contactForm textarea:focus{border-color:#ff7a83!important;box-shadow:0 0 0 3px rgba(240,68,85,.13)}
+.contactForm>small{color:#e8c8b9!important}
+.contactfoot,.footer,.aboutStats{border-color:rgba(255,240,231,.22)!important}
+.contactfoot,.footer,.aboutStats span{color:#e8c8b9!important}
+.primary{
+ background:linear-gradient(110deg,#8f1028 0%,#c50337 58%,#f04455 100%)!important;
+ color:#fff!important;
+}
+.plain{color:#fff0e7!important;background:rgba(255,240,231,.09)!important}
+.plain:hover{background:#c50337!important;color:#fff!important}
+.navContact{color:#fed7b8!important}
+@media(max-width:800px){.nav{background:#321116!important}}
