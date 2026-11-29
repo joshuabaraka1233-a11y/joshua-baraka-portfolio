@@ -22,10 +22,13 @@ export default function Home(){
   audio.volume=.8;
   const tryStart=()=>{audio.play().then(()=>{setMusicPlaying(true);setMusicNeedsTap(false)}).catch(()=>setMusicNeedsTap(true))};
   tryStart();
-  const unlock=()=>{if(audio.paused)tryStart()};
+  const unlock=(event:PointerEvent)=>{
+   const target=event.target as HTMLElement|null;
+   if(target?.closest(".siteMusic"))return;
+   if(audio.paused)tryStart();
+  };
   window.addEventListener("pointerdown",unlock,{once:true});
-  window.addEventListener("keydown",unlock,{once:true});
-  return()=>{window.removeEventListener("pointerdown",unlock);window.removeEventListener("keydown",unlock)};
+  return()=>window.removeEventListener("pointerdown",unlock);
  },[]);
  function toggleMusic(){
   const audio=audioRef.current;
